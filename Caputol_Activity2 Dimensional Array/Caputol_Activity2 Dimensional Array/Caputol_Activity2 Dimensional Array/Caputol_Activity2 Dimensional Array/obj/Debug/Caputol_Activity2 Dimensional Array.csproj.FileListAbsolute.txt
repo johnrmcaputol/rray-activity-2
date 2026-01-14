@@ -1,0 +1,7 @@
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\bin\Debug\Caputol_Activity2 Dimensional Array.exe.config
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\bin\Debug\Caputol_Activity2 Dimensional Array.exe
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\bin\Debug\Caputol_Activity2 Dimensional Array.pdb
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\obj\Debug\Caputol_Activity2 Dimensional Array.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\obj\Debug\Caputol_Activity2 Dimensional Array.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\obj\Debug\Caputol_Activity2 Dimensional Array.exe
+C:\Users\ACT-STUDENT\Desktop\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\Caputol_Activity2 Dimensional Array\obj\Debug\Caputol_Activity2 Dimensional Array.pdb
